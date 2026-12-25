@@ -27,7 +27,7 @@ st.markdown(
     """
     <style>
     .block-container {
-        padding-top: 1.4rem;
+        padding-top: 3.2rem;
         padding-bottom: 2.5rem;
         max-width: 1400px;
     }
@@ -160,6 +160,7 @@ COLOR_NIGHT = "#6366F1"   # Indigo
 COLOR_DAY = "#F59E0B"     # Amber
 COLOR_NEG = "#F43F5E"     # Rose
 COLOR_POS = "#10B981"     # Emerald
+COLOR_TREAT = COLOR_POS   # Treatment arm (free_delivery)
 COLOR_CTRL = "#64748B"    # Slate
 COLOR_INFO = "#38BDF8"    # Sky
 
