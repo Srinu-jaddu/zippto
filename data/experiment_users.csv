@@ -1,0 +1,9 @@
+city,experiment_group,assigned_users
+Bengaluru,control,7119
+Bengaluru,free_delivery,7255
+Gurugram,control,3798
+Gurugram,free_delivery,3729
+Hyderabad,control,3731
+Hyderabad,free_delivery,3727
+Mumbai,control,6254
+Mumbai,free_delivery,6387
